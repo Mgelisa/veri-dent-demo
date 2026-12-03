@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ვერი დენტი · Veri Dent — სტომატოლოგიური კლინიკა ნაძალადევის მეტროსთან</title>
+  <meta name="description" content="Veri Dent — 5.0 ★ Google. უმტკივნეულო სტომატოლოგია ნაძალადევის მეტროსთან: გათეთრება, დაბჟენა, იმპლანტაცია, ბრეკეტები, ღრძილების მკურნალობა. ორშ–შაბ 10:00–21:00. ☎ 599 13 71 72">
+  <meta name="theme-color" content="#16123a">
+  <meta property="og:title" content="Veri Dent · ვერი დენტი — სტომატოლოგიური კლინიკა">
+  <meta property="og:description" content="5.0 ★ Google · ნაძალადევის მეტროსთან · ორშ–შაბ 10:00–21:00">
+  <meta property="og:image" content="assets/chair-room.jpg">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Instrument+Serif:ital@0;1&family=Noto+Sans+Georgian:wdth,wght@62.5..100,300..900&family=Noto+Serif+Georgian:wdth,wght@62.5..100,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  } }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Veri Dent · ვერი დენტი",
+    "image": "assets/chair-room.jpg",
+    "telephone": ["+995599137172", "+995571134521"],
+    "email": "vtclinic.dental@gmail.com",
+    "address": { "@type": "PostalAddress", "streetAddress": "81 Eros Manjgaladze St / 17 Khevsureti St", "addressLocality": "Tbilisi", "postalCode": "0180", "addressCountry": "GE" },
+    "geo": { "@type": "GeoCoordinates", "latitude": 41.7338179, "longitude": 44.7975939 },
+    "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "21:00" }],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "14" }
+  }
+  </script>
+</head>
+<body class="is-loading">
+
+  <!-- Preloader: the logo tooth draws itself -->
+  <div class="curtain" aria-hidden="true">
+    <div class="curtain__inner">
+      <svg class="curtain__mark" viewBox="0 0 100 124" fill="none">
+        <path class="c-left" d="M50 16C38 6 14 5 9 27c-4 20 6 36 10 56 3 17 6 31 14 31 7 0 9-18 11-30"/>
+        <path class="c-right" d="M50 16c12-10 36-11 41 11 4 20-6 36-10 56-3 17-6 31-14 31-7 0-9-18-11-30"/>
+        <path class="c-v" d="M37 40l13 24 13-24"/>
+      </svg>
+      <div class="curtain__word">VERI DENT</div>
+    </div>
+  </div>
+
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+  <a class="skip" href="#main" data-en="Skip to content">გადასვლა შინაარსზე</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Veri Dent — მთავარი">
+      <img class="brand__logo" src="assets/logo.svg" alt="Veri Dent logo — tooth with VD monogram" width="34" height="42">
+      <span class="brand__text">
+        <span class="brand__name">VERI DENT</span>
+        <span class="brand__sub" data-en="dental clinic">სტომატოლოგიური კლინიკა</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="მთავარი ნავიგაცია">
+      <a href="#services" data-en="Treatments">სერვისები</a>
+      <a href="#implant" data-en="Implants">იმპლანტი</a>
+      <a href="#clinic" data-en="The clinic">კლინიკა</a>
+      <a href="#reviews" data-en="Reviews">შეფასებები</a>
+      <a href="#visit" data-en="Find us">მისამართი</a>
+    </nav>
+    <div class="header__actions">
+      <button class="lang" type="button" aria-label="Switch language / ენის შეცვლა">
+        <span class="lang__opt is-on" data-lang="ka">ქარ</span><span class="lang__sep">/</span><span class="lang__opt" data-lang="en">EN</span>
+      </button>
+      <a class="btn btn--small btn--ink magnetic" href="#book" data-en="Book a visit">ჩაწერა</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow reveal-line"><span class="dot"></span><span data-en="Dental clinic · Nadzaladevi, Tbilisi">სტომატოლოგიური კლინიკა · ნაძალადევი</span></p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span data-en="Dentistry">სტომატოლოგი,</span></span>
+          <span class="line"><span data-en="you won’t">რომლისაც</span></span>
+          <span class="line"><em data-en="be afraid of.">აღარ გეშინია.</em></span>
+        </h1>
+        <p class="hero__lede reveal-line" data-en="Veri Dent, a few steps from Nadzaladevi metro: painless treatment, modern equipment, and a team that all 14 of its Google reviewers rated five stars.">ვერი დენტი ნაძალადევის მეტროსთან — უმტკივნეულო მკურნალობა, თანამედროვე აპარატურა და გუნდი, რომელსაც Google-ზე ყველა შემფასებელმა ხუთი ვარსკვლავი მისცა.</p>
+        <div class="hero__ctas reveal-line">
+          <a class="btn btn--cyan magnetic" href="#book" data-cursor="ჩაწერა">
+            <span data-en="Book a visit">ჩაეწერე ვიზიტზე</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost magnetic" href="tel:+995599137172">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+            599 13 71 72
+          </a>
+        </div>
+        <ul class="hero__facts reveal-line">
+          <li><strong>5.0</strong><span class="stars" aria-hidden="true">★★★★★</span><span data-en="14 Google reviews">14 შეფასება Google-ზე</span></li>
+          <li><span class="open-pill" data-open-pill><span class="open-pill__dot"></span><span class="open-pill__txt">ორშ–შაბ 10:00–21:00</span></span></li>
+        </ul>
+      </div>
+
+      <div class="hero__stage">
+        <figure class="hero__arch">
+          <img src="assets/chair-room.jpg" alt="Veri Dent treatment room with a navy dental chair, blue walls and framed certificates" width="1600" height="947" fetchpriority="high">
+        </figure>
+        <canvas class="hero__gl" id="hero-gl" aria-hidden="true"></canvas>
+        <div class="float-card float-card--rating tilt" aria-hidden="true">
+          <div class="float-card__g">G</div>
+          <div>
+            <div class="float-card__big">5.0 <span>★★★★★</span></div>
+            <div class="float-card__small" data-en="14 of 14 reviews · five stars">14-დან 14 შეფასება · ხუთიანი</div>
+          </div>
+        </div>
+        <div class="float-card float-card--quote tilt" aria-hidden="true">
+          <p data-en="“…she does everything painlessly”">„…უმტკივნეულოდ აკეთებს ყველაფერს“</p>
+          <span data-en="Ketevan, about Dr. Sopho">ქეთევანი, სოფო ექიმზე</span>
+        </div>
+        <p class="hero__hint" aria-hidden="true" data-en="drag the tooth">ატრიალე კბილი</p>
+      </div>
+
+      <a class="hero__scroll" href="#services" aria-label="Scroll to treatments"><span></span></a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span data-en="Whitening">გათეთრება</span><i>✦</i><span data-en="Fillings">დაბჟენა</span><i>✦</i><span data-en="Gum care">ღრძილების მკურნალობა</span><i>✦</i><span data-en="Implants">იმპლანტაცია</span><i>✦</i><span data-en="Braces">ბრეკეტები</span><i>✦</i><span data-en="Crowns & dentures">გვირგვინი და პროთეზი</span><i>✦</i><span data-en="Extraction">ამოღება</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ 3D SMILE / SERVICES ============ -->
+    <section class="smile band-ink" id="services" aria-labelledby="services-title">
+      <div class="smile__head">
+        <p class="eyebrow eyebrow--light reveal" data-en="Treatments · interactive 3D">სერვისები · ინტერაქტიული 3D</p>
+        <h2 class="display reveal" id="services-title"><span data-en="Pick a treatment.">აირჩიე მკურნალობა</span> <em data-en="Watch it happen.">და ნახე, როგორ ხდება.</em></h2>
+      </div>
+
+      <div class="smile__grid">
+        <ol class="treatments" role="tablist" aria-label="Treatments">
+          <li><button class="treat is-active" role="tab" aria-selected="true" data-act="whitening">
+            <span class="treat__n">01</span><span class="treat__name" data-en="Whitening">გათეთრება</span>
+          </button></li>
+          <li><button class="treat" role="tab" aria-selected="false" data-act="filling">
+            <span class="treat__n">02</span><span class="treat__name" data-en="Fillings">დაბჟენა</span>
+          </button></li>
+          <li><button class="treat" role="tab" aria-selected="false" data-act="gums">
+            <span class="treat__n">03</span><span class="treat__name" data-en="Gum care">ღრძილების მკურნალობა</span>
+          </button></li>
+          <li><button class="treat" role="tab" aria-selected="false" data-act="implant">
+            <span class="treat__n">04</span><span class="treat__name" data-en="Implants">იმპლანტაცია</span>
+          </button></li>
+          <li><button class="treat" role="tab" aria-selected="false" data-act="braces">
+            <span class="treat__n">05</span><span class="treat__name" data-en="Braces">ბრეკეტები</span>
+          </button></li>
+          <li><button class="treat" role="tab" aria-selected="false" data-act="crown">
+            <span class="treat__n">06</span><span class="treat__name" data-en="Crowns & dentures">გვირგვინი და პროთეზი</span>
+          </button></li>
+          <li><button class="treat" role="tab" aria-selected="false" data-act="extraction">
+            <span class="treat__n">07</span><span class="treat__name" data-en="Extraction">ამოღება</span>
+          </button></li>
+        </ol>
+
+        <div class="smile__stage">
+          <canvas id="smile-gl" aria-label="3D model of a smile showing the selected treatment" role="img"></canvas>
+          <div class="smile__fallback"><img src="assets/chair-room.jpg" alt="Veri Dent treatment room" loading="lazy" width="1600" height="947"></div>
+          <button class="replay" type="button" aria-label="Replay animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v5h5"/></svg><span data-en="replay">თავიდან</span></button>
+          <p class="smile__hint" data-en="drag to rotate">გადაატრიალე</p>
+        </div>
+
+        <div class="treat-panel" aria-live="polite">
+          <article class="treat-info is-active" data-info="whitening">
+            <h3 data-en="Whitening">კბილების გათეთრება</h3>
+            <p data-en="Lifts years of coffee, tea and tobacco stains for a natural, healthy white without harming the enamel.">აქრობს ყავის, ჩაისა და თამბაქოს წლობით დაგროვილ ლაქებს — ბუნებრივი, ჯანსაღი თეთრი ფერი, ემალის დაზიანების გარეშე.</p>
+            <ul><li data-en="One visit">ერთ ვიზიტში</li><li data-en="Enamel-safe">ემალისთვის უსაფრთხო</li></ul>
+          </article>
+          <article class="treat-info" data-info="filling">
+            <h3 data-en="Fillings">კბილის დაბჟენა</h3>
+            <p data-en="We clean out the decay and fill it with tooth-coloured composite, hardened with a blue curing light. Nobody will ever see it.">ვწმენდთ კარიესს და ვავსებთ კბილისფერი კომპოზიტით, რომელიც ლურჯი სინათლით მყარდება. ბჟენს ვერავინ შეამჩნევს.</p>
+            <ul><li data-en="Tooth-coloured">კბილისფერი</li><li data-en="Under local anaesthesia">ადგილობრივი ანესთეზიით</li></ul>
+          </article>
+          <article class="treat-info" data-info="gums">
+            <h3 data-en="Gum care">ღრძილების მკურნალობა</h3>
+            <p data-en="Bleeding when you brush, swelling, bad breath: we treat the cause, not just the symptom, and bring your gums back to a healthy pink.">სისხლდენა კბილის გახეხვისას, შეშუპება, უსიამოვნო სუნი — ვმკურნალობთ მიზეზს და არა მხოლოდ სიმპტომს, ღრძილს კი ჯანსაღ ფერს ვუბრუნებთ.</p>
+            <ul><li data-en="Deep cleaning">ღრმა წმენდა</li><li data-en="Home-care plan">მოვლის გეგმა სახლისთვის</li></ul>
+          </article>
+          <article class="treat-info" data-info="implant">
+            <h3 data-en="Implants">იმპლანტაცია</h3>
+            <p data-en="A titanium root, an abutment and a crown where a tooth was lost, so you can't tell it from your own.">დაკარგული კბილის ადგილას — ტიტანის ფესვი, აბატმენტი და გვირგვინი. ნამდვილისგან ვერ გაარჩევ.</p>
+            <ul><li data-en="Titanium root">ტიტანის ფესვი</li><li data-en="See the 3 steps ↓">იხილე 3 ნაბიჯი ↓</li></ul>
+          </article>
+          <article class="treat-info" data-info="braces">
+            <h3 data-en="Braces">ბრეკეტები</h3>
+            <p data-en="A straight bite at any age. Braces, with check-ups at every stage until the result is where we planned it.">სწორი თანკბილვა ნებისმიერ ასაკში — ბრეკეტ-სისტემა და კონტროლი ყოველ ეტაპზე, სანამ შედეგი დაგეგმილს არ დაემთხვევა.</p>
+            <ul><li data-en="Teens & adults">მოზარდები და უფროსები</li><li data-en="Staged check-ups">ეტაპობრივი კონტროლი</li></ul>
+          </article>
+          <article class="treat-info" data-info="crown">
+            <h3 data-en="Crowns & dentures">გვირგვინი და პროთეზი</h3>
+            <p data-en="A broken or heavily filled tooth gets its shape and bite back with a crown, a bridge or a denture, matched to the teeth next to it.">გატეხილ ან ძლიერ დაზიანებულ კბილს ფორმასა და ფუნქციას ვუბრუნებთ გვირგვინით, ხიდით ან პროთეზით — მეზობელი კბილების ფერში.</p>
+            <ul><li data-en="Colour-matched">ფერში შერჩეული</li><li data-en="Bridges & dentures">ხიდი და პროთეზი</li></ul>
+          </article>
+          <article class="treat-info" data-info="extraction">
+            <h3 data-en="Extraction">კბილის ამოღება</h3>
+            <p data-en="When a tooth truly can't be saved: gently and under anaesthesia. But first we always try to save it. One patient came to us after being told elsewhere to have her teeth pulled, and left with them filled.">როცა კბილის გადარჩენა ნამდვილად შეუძლებელია — ფრთხილად და ანესთეზიით. მაგრამ ჯერ ყოველთვის ვცდილობთ გადარჩენას: ერთ-ერთ პაციენტს სხვაგან ამოღება ურჩიეს, ჩვენთან კი კბილები დაუბჟინეს.</p>
+            <ul><li data-en="Save first">ჯერ — გადარჩენა</li><li data-en="Painless">უმტკივნეულოდ</li></ul>
+          </article>
+          <a class="btn btn--cyan btn--block magnetic" href="#book" data-book-from-treatment><span data-en="Book this treatment">ჩაეწერე ამ სერვისზე</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ IMPLANT SCROLLYTELLING ============ -->
+    <section class="implant" id="implant" aria-labelledby="implant-title">
+      <div class="implant__sticky">
+        <div class="implant__copy">
+          <p class="eyebrow" data-en="Implants · how it works">იმპლანტი · როგორ მუშაობს</p>
+          <h2 class="display" id="implant-title"><span data-en="A new tooth,">ახალი კბილი</span> <em data-en="in three steps.">სამ ნაბიჯად.</em></h2>
+          <ol class="chapters">
+            <li class="chapter is-active" data-ch="0">
+              <span class="chapter__n">01</span>
+              <div>
+                <h3 data-en="Titanium root">ტიტანის ფესვი</h3>
+                <p data-en="A biocompatible titanium screw is placed in the jawbone and, over a few months, fuses with it like a natural root.">ძვალში თავსდება ბიოთავსებადი ტიტანის ხრახნი, რომელიც რამდენიმე თვეში ძვალს ერწყმის — როგორც ბუნებრივი ფესვი.</p>
+              </div>
+            </li>
+            <li class="chapter" data-ch="1">
+              <span class="chapter__n">02</span>
+              <div>
+                <h3 data-en="Abutment">აბატმენტი</h3>
+                <p data-en="A small connector is fixed onto the implant. This is what the new crown will sit on.">იმპლანტზე მაგრდება პატარა შემაერთებელი — სწორედ მასზე დაჯდება ახალი გვირგვინი.</p>
+              </div>
+            </li>
+            <li class="chapter" data-ch="2">
+              <span class="chapter__n">03</span>
+              <div>
+                <h3 data-en="Crown">გვირგვინი</h3>
+                <p data-en="A crown matched in colour and shape to your own teeth. You chew, laugh and smile like before.">გვირგვინი შენი კბილების ფერსა და ფორმაში. ღეჭავ, იცინი და იღიმი — როგორც ადრე.</p>
+              </div>
+            </li>
+          </ol>
+          <div class="implant__meter" aria-hidden="true"><span></span></div>
+        </div>
+        <div class="implant__stage">
+          <canvas id="implant-gl" aria-label="3D implant assembling into the jaw as you scroll" role="img"></canvas>
+          <div class="implant__labels" aria-hidden="true">
+            <span class="lbl lbl--crown" data-en="crown">გვირგვინი</span>
+            <span class="lbl lbl--abut" data-en="abutment">აბატმენტი</span>
+            <span class="lbl lbl--screw" data-en="titanium root">ტიტანის ფესვი</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEAR-FREE BAND ============ -->
+    <section class="care band-brick" id="care" aria-labelledby="care-title">
+      <div class="care__inner">
+        <p class="eyebrow eyebrow--light reveal" data-en="For people who are scared of the dentist">მათთვის, ვისაც სტომატოლოგის ეშინია</p>
+        <blockquote class="care__quote reveal">
+          <p id="care-title" data-en="“I was very afraid of dental work, and especially the needle, but with Dr. Sopho it’s wonderful. She’s always positive, always encouraging, and most importantly, she does everything painlessly.”">„ძალიან მეშინოდა კბილის გაკეთება და განსაკუთრებით კი ნემსის, მაგრამ სოფო ექიმთან მშვენიერია. მუდამ პოზიტიურია, სულ გამხნევებს და რაც მთავარია — უმტკივნეულოდ აკეთებს ყველაფერს.“</p>
+          <footer><span class="care__name" data-en="Ketevan G.">ქეთევანი გ.</span><span class="care__src">★★★★★ Google</span></footer>
+        </blockquote>
+        <ul class="care__promises">
+          <li class="reveal"><span class="care__k">01</span><div><h3 data-en="We explain first">ჯერ აგიხსნით</h3><p data-en="You hear what we'll do, and why, before anything starts.">სანამ რამეს დავიწყებთ, გეცოდინება რას ვაკეთებთ და რატომ.</p></div></li>
+          <li class="reveal"><span class="care__k">02</span><div><h3 data-en="No pain, no rush">ტკივილისა და აჩქარების გარეშე</h3><p data-en="Proper anaesthesia, and a pause whenever you raise your hand.">სწორი ანესთეზია და პაუზა — როცა კი ხელს ასწევ.</p></div></li>
+          <li class="reveal"><span class="care__k">03</span><div><h3 data-en="Save the tooth first">ჯერ კბილს ვინარჩუნებთ</h3><p data-en="Extraction is the last option, not the first.">ამოღება ბოლო არჩევანია და არა პირველი.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ THE CLINIC / LOOKBOOK ============ -->
+    <section class="clinic" id="clinic" aria-labelledby="clinic-title">
+      <div class="clinic__head">
+        <h2 class="display reveal" id="clinic-title"><span data-en="Bright, calm,">ნათელი, მშვიდი</span> <em data-en="and spotless.">და სუფთა.</em></h2>
+        <p class="lede reveal" data-en="“A clean, friendly environment full of professionals.” That’s how Lika described us on Google. Look around before you come in.">„სუფთა, მეგობრული და პროფესიონალებით სავსე გარემოა“ — ასე გვიწერს ლიკა Google-ზე. ნახე, სანამ მოხვალ.</p>
+      </div>
+      <div class="lookbook">
+        <figure class="shot shot--a tilt reveal" data-full="assets/chair-room.jpg">
+          <img src="assets/chair-room.jpg" alt="Treatment room with dental chair and certificates on a blue wall" loading="lazy" width="1600" height="947">
+          <figcaption><span>01</span><span data-en="Treatment room">სამკურნალო კაბინეტი</span></figcaption>
+        </figure>
+        <figure class="shot shot--b tilt reveal" data-full="assets/lounge.jpg">
+          <img src="assets/lounge.jpg" alt="Waiting lounge with a sofa under tall arched windows" loading="lazy" width="1600" height="956">
+          <figcaption><span>02</span><span data-en="Waiting lounge">მოსაცდელი</span></figcaption>
+        </figure>
+        <figure class="shot shot--c tilt reveal" data-full="assets/certificates.jpg">
+          <img src="assets/certificates.jpg" alt="Wall of certificates under the Veri Dent logo" loading="lazy" width="1600" height="958">
+          <figcaption><span>03</span><span data-en="Certified team">სერტიფიცირებული გუნდი</span></figcaption>
+        </figure>
+        <figure class="shot shot--d tilt reveal" data-full="assets/diplomas.jpg">
+          <img src="assets/diplomas.jpg" alt="Framed diplomas and certificates of the doctors" loading="lazy" width="1600" height="961">
+          <figcaption><span>04</span><span data-en="Diplomas">დიპლომები</span></figcaption>
+        </figure>
+        <figure class="shot shot--e tilt reveal" data-full="assets/entrance.jpg">
+          <img src="assets/entrance.jpg" alt="Red-brick building with the clinic entrance and Dental Clinic sign" loading="lazy" width="1600" height="956">
+          <figcaption><span>05</span><span data-en="Our entrance">შესასვლელი</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="reviews band-ink" id="reviews" aria-labelledby="reviews-title">
+      <div class="reviews__head">
+        <div class="score reveal">
+          <span class="score__num" data-count="5.0">5.0</span>
+          <span class="score__stars" aria-hidden="true">★★★★★</span>
+          <span class="score__meta" data-en="14 reviews on Google, every one five stars">14 შეფასება Google-ზე — ყველა ხუთიანი</span>
+        </div>
+        <h2 class="display display--light reveal" id="reviews-title"><span data-en="“I’ve found my family’s">„ვიპოვე ჩემი ოჯახის</span> <em data-en="dental clinic.”">სტომატოლოგიური კლინიკა.“</em></h2>
+      </div>
+      <div class="reviews__rail" tabindex="0" aria-label="Google reviews">
+        <article class="review reveal">
+          <div class="review__stars" aria-label="5 stars">★★★★★</div>
+          <p data-en="I had the best experience at this clinic! You can feel the professionalism and the caring environment. The service is top level and the clinic has modern equipment. Special thanks to the staff for their attention. I’ve truly found my family’s dental clinic. I recommend it to everyone!">საუკეთესო გამოცდილება მქონდა ამ კლინიკაში! იგრძნობა პროფესიონალიზმი და მზრუნველი გარემო. მომსახურება არის უმაღლეს დონეზე, კლინიკა კი აღჭურვილია თანამედროვე აპარატურით. განსაკუთრებული მადლობა პერსონალს ყურადღებისთვის. ნამდვილად ვიპოვნე ჩემი ოჯახის სტომატოლოგიური კლინიკა. ყველას ვურჩევ!</p>
+          <footer><span class="avatar">T</span>T. M</footer>
+        </article>
+        <article class="review reveal">
+          <div class="review__stars" aria-label="5 stars">★★★★★</div>
+          <p data-en="I’m truly amazed by your professionalism. You filled teeth that I’d been told elsewhere to have pulled. I’m so glad I found you ♥️">მართლაც გაოცებული ვარ თქვენი პროფესიონალიზმით, ისეთი კბილები დამიბჟინეთ, სხვაგან ამოღება რომ მითხრეს. მიხარია, რომ აღმოგაჩინეთ ♥️</p>
+          <footer><span class="avatar">M</span>Maiko</footer>
+        </article>
+        <article class="review reveal">
+          <div class="review__stars" aria-label="5 stars">★★★★★</div>
+          <p data-en="The clinic has a very reliable, strong team ❤️ My big recommendation goes to Dr. Nazi, a true professional. Reliable, knowledgeable, warm and sweet ❤️">ძალიან სანდო და ძლიერი გუნდი ჰყავს კლინიკას ❤️ ჩემი დიდი რეკომენდაცია ნაზი ექიმს, რომელიც თავისი საქმის პროფესიონალია. საიმედო, მცოდნე, თბილი და ტკბილი ❤️</p>
+          <footer><span class="avatar">O</span>Oliko Kh.</footer>
+        </article>
+        <article class="review reveal">
+          <div class="review__stars" aria-label="5 stars">★★★★★</div>
+          <p data-en="I highly recommend this clinic. It’s a clean, friendly place full of professionals. They’re really good and do their job as well as it can be done ❤️">ჩემი დიდი რეკომენდაცია ამ კლინიკას — სუფთა, მეგობრული და პროფესიონალებით სავსე გარემოა. ნამდვილად კარგები და თავიანთი საქმის საუკეთესოდ შემსრულებლები არიან ❤️</p>
+          <footer><span class="avatar">L</span>Lika B.</footer>
+        </article>
+        <article class="review reveal">
+          <div class="review__stars" aria-label="5 stars">★★★★★</div>
+          <p data-en="Everyone is so lovely. I was very afraid of dental work, especially the needle, but Dr. Sopho is wonderful. Always positive, always encouraging, and she does everything painlessly 🥹">ყველანი ძალიან საყვარლები არიან. ძალიან მეშინოდა კბილის გაკეთება და განსაკუთრებით ნემსის, მაგრამ სოფო ექიმთან მშვენიერია. მუდამ პოზიტიურია, სულ გამხნევებს და უმტკივნეულოდ აკეთებს ყველაფერს 🥹</p>
+          <footer><span class="avatar">ქ</span><span data-en="Ketevan G.">ქეთევანი გ.</span></footer>
+        </article>
+      </div>
+      <a class="link-arrow" href="https://www.google.com/maps/place/?q=place_id:ChIJhVaTZ4lzREARNfCiKGl4pl0" target="_blank" rel="noopener"><span data-en="Read all reviews on Google">ყველა შეფასება Google-ზე</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section class="book" id="book" aria-labelledby="book-title">
+      <div class="book__intro">
+        <h2 class="display reveal" id="book-title"><span data-en="Thirty seconds,">30 წამი</span> <em data-en="and you’re booked.">და ჩაწერილი ხარ.</em></h2>
+        <p class="lede reveal" data-en="Pick what you need and when it suits you. Your request goes straight to the clinic’s WhatsApp, and they’ll confirm the exact time with you.">აირჩიე სერვისი და შენთვის სასურველი დრო — მოთხოვნა პირდაპირ კლინიკის WhatsApp-ზე წავა და ზუსტ დროს დაგიდასტურებენ.</p>
+        <div class="book__alt reveal">
+          <a href="tel:+995599137172" class="book__phone">599 13 71 72</a>
+          <a href="tel:+995571134521" class="book__phone">571 13 45 21</a>
+        </div>
+      </div>
+
+      <form class="booker reveal" novalidate>
+        <fieldset>
+          <legend data-en="1 · What do you need?">1 · რა გჭირდება?</legend>
+          <div class="chips" data-group="service">
+            <button type="button" class="chip" data-val="კონსულტაცია|Check-up" data-en="Check-up">კონსულტაცია</button>
+            <button type="button" class="chip" data-val="ტკივილი|Toothache" data-en="Toothache">მტკივა კბილი</button>
+            <button type="button" class="chip" data-val="გათეთრება|Whitening" data-en="Whitening">გათეთრება</button>
+            <button type="button" class="chip" data-val="დაბჟენა|Filling" data-en="Filling">დაბჟენა</button>
+            <button type="button" class="chip" data-val="ღრძილები|Gum care" data-en="Gum care">ღრძილები</button>
+            <button type="button" class="chip" data-val="იმპლანტაცია|Implant" data-en="Implant">იმპლანტი</button>
+            <button type="button" class="chip" data-val="ბრეკეტები|Braces" data-en="Braces">ბრეკეტები</button>
+            <button type="button" class="chip" data-val="გვირგვინი/პროთეზი|Crown/denture" data-en="Crown / denture">გვირგვინი / პროთეზი</button>
+            <button type="button" class="chip" data-val="ამოღება|Extraction" data-en="Extraction">ამოღება</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend data-en="2 · Which day?">2 · რომელ დღეს?</legend>
+          <div class="chips chips--days" data-group="day"></div>
+        </fieldset>
+        <fieldset>
+          <legend data-en="3 · What time?">3 · რომელ საათზე?</legend>
+          <div class="chips" data-group="time">
+            <button type="button" class="chip" data-val="10:00–13:00" >10:00–13:00</button>
+            <button type="button" class="chip" data-val="13:00–17:00">13:00–17:00</button>
+            <button type="button" class="chip" data-val="17:00–21:00">17:00–21:00</button>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="bk-name" data-en="Your name">შენი სახელი</label>
+          <input id="bk-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="booker__summary" aria-live="polite"></div>
+        <div class="booker__send">
+          <button type="submit" class="btn btn--cyan magnetic">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg>
+            <span data-en="Send via WhatsApp">გაგზავნა WhatsApp-ით</span>
+          </button>
+          <a class="btn btn--ghost" href="tel:+995599137172" data-en="or call">ან დარეკე</a>
+        </div>
+      </form>
+    </section>
+
+    <!-- ============ VISIT ============ -->
+    <section class="visit band-ink" id="visit" aria-labelledby="visit-title">
+      <div class="visit__info">
+        <h2 class="display display--light reveal" id="visit-title"><span data-en="The red-brick house">წითელი აგურის სახლი</span> <em data-en="by Nadzaladevi metro.">ნაძალადევის მეტროსთან.</em></h2>
+
+        <dl class="facts">
+          <div class="facts__row reveal">
+            <dt data-en="Address">მისამართი</dt>
+            <dd>
+              <span data-en="81 Eros Manjgaladze St / corner of 17 Khevsureti St, Tbilisi 0180">ეროს მანჯგალაძის ქ. 81 / ხევსურეთის ქ. 17-ის კუთხე, თბილისი 0180</span>
+              <button class="copy" type="button" data-copy="ეროს მანჯგალაძის ქ. 81 / ხევსურეთის ქ. 17, თბილისი" data-en="copy">კოპირება</button>
+            </dd>
+          </div>
+          <div class="facts__row reveal">
+            <dt data-en="Phone">ტელეფონი</dt>
+            <dd>
+              <a href="tel:+995599137172">599 13 71 72</a> · <a href="tel:+995571134521">571 13 45 21</a>
+              <button class="copy" type="button" data-copy="+995 599 13 71 72" data-en="copy">კოპირება</button>
+            </dd>
+          </div>
+          <div class="facts__row reveal">
+            <dt data-en="Email">ელ-ფოსტა</dt>
+            <dd><a href="mailto:vtclinic.dental@gmail.com">vtclinic.dental@gmail.com</a></dd>
+          </div>
+          <div class="facts__row reveal">
+            <dt data-en="Hours">სამუშაო საათები</dt>
+            <dd>
+              <ul class="hours" data-hours></ul>
+            </dd>
+          </div>
+        </dl>
+        <div class="visit__ctas reveal">
+          <a class="btn btn--cyan magnetic" href="https://www.google.com/maps/dir/?api=1&destination=41.7338179,44.7975939" target="_blank" rel="noopener"><span data-en="Get directions">გზის ჩვენება</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        </div>
+      </div>
+
+      <div class="visit__media">
+        <div class="map reveal">
+          <iframe title="Veri Dent on Google Maps" src="https://maps.google.com/maps?q=41.7338179,44.7975939&z=17&hl=ka&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="wayfind">
+          <figure class="wayfind__shot reveal" data-full="assets/entrance.jpg">
+            <img src="assets/entrance.jpg" alt="Clinic entrance: steps up to a door with a Dental Clinic window poster, in a red-brick building" loading="lazy" width="1600" height="956">
+            <figcaption data-en="Look for the arched door with the smile poster">ეძებე თაღოვანი კარი ღიმილის პლაკატით</figcaption>
+          </figure>
+          <figure class="wayfind__shot reveal" data-full="assets/ramp.jpg">
+            <img src="assets/ramp.jpg" alt="A long step-free ramp with handrail leading to the clinic door" loading="lazy" width="1600" height="956">
+            <figcaption data-en="Step-free ramp: fine for strollers and wheelchairs">პანდუსი — ეტლითაც და ბავშვის ეტლითაც მოხერხებულია</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__brand">
+      <img src="assets/logo.svg" alt="Veri Dent logo" width="40" height="50">
+      <div>
+        <strong>VERI DENT</strong>
+        <span data-en="Dental clinic · Nadzaladevi, Tbilisi">სტომატოლოგიური კლინიკა · ნაძალადევი, თბილისი</span>
+      </div>
+    </div>
+    <div class="site-footer__cols">
+      <p><span data-en="Mon–Sat">ორშ–შაბ</span> 10:00–21:00<br><span data-en="Sunday closed">კვირა — დასვენება</span></p>
+      <p><a href="tel:+995599137172">599 13 71 72</a><br><a href="tel:+995571134521">571 13 45 21</a></p>
+      <p><a href="mailto:vtclinic.dental@gmail.com">vtclinic.dental@gmail.com</a><br><span data-en="Women-owned business">ქალის მიერ მართული ბიზნესი</span></p>
+    </div>
+    <p class="site-footer__fine">© <span data-year></span> Veri Dent</p>
+  </footer>
+
+  <!-- Mobile thumb bar -->
+  <nav class="thumbbar" aria-label="Quick actions">
+    <a href="tel:+995599137172"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-en="Call">დარეკვა</span></a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=41.7338179,44.7975939" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span data-en="Directions">გზა</span></a>
+    <a href="#book" class="thumbbar__main"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span data-en="Book">ჩაწერა</span></a>
+  </nav>
+
+  <!-- Lightbox -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lightbox__close" type="button" aria-label="Close">×</button>
+    <img alt="Veri Dent clinic photo, enlarged" src="assets/chair-room.jpg">
+  </div>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+  <script type="module" src="scenes.js"></script>
+</body>
+</html>
